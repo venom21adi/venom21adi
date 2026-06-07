@@ -1,16 +1,137 @@
-## Hi there 👋
+<!-- Header -->
+<div align="center">
 
-<!--
-**venom21adi/venom21adi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Aditya Shah
+### AI Engineer · Building Where Failure Has Real Consequences
 
-Here are some ideas to get you started:
+*Healthcare · Fintech · Regulated Domains*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-adityarshah91-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adityarshah91/)
+[![Email](https://img.shields.io/badge/Email-adityarshah91%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:adityarshah91@gmail.com)
+[![Location](https://img.shields.io/badge/Location-Ahmedabad%2C%20India-34A853?style=flat-square&logo=googlemaps&logoColor=white)]()
+
+</div>
+
+---
+
+## Who I Am
+
+Most AI projects fail not because the model was wrong — but because nobody planned for what happens when it is.
+
+I've spent **10+ years** building data and AI systems in environments where a wrong prediction means a denied insurance claim, a missed clinical signal, or a compliance violation. That shapes everything — architecture decisions, fallback strategies, audit design, human-in-the-loop placement.
+
+Currently building production-grade **agentic AI systems** for US healthcare and financial services: on-premise LLMs, multimodal RAG over clinical data, prior authorization prediction at 4M+ claim scale — systems that operate under HIPAA, justify their outputs, and keep humans meaningfully in the loop.
+
+**3 Patents · 2 International Publications · M.E. BITS Pilani · Ex-GE Power**
+
+---
+
+## What I Build
+
+```
+┌─────────────────────────────────────────────────────────────────┐
+│                                                                 │
+│   Clinical & Financial AI that works when stakes are real       │
+│                                                                 │
+│   On-Prem LLMs  ──►  No PHI leaves the firewall               │
+│   Agentic Workflows ──►  Autonomous + auditable                │
+│   Multimodal RAG  ──►  Text + imaging + structured data        │
+│   Scale  ──►  150M+ records, 8TB+ weekly, 4M+ claims          │
+│                                                                 │
+└─────────────────────────────────────────────────────────────────┘
+```
+
+---
+
+## Featured Projects
+
+### 🏥 [Med-Multimodal-RAG](https://github.com/venom21adi/Med-Multimodal-RAG)
+**Clinical RAG that bridges the modality gap**
+
+Standard CLIP-based retrieval returns visually similar X-rays — not clinically correct ones. This system fuses chest radiology (NIH X-ray14) with structured EHR lab data (Synthea) in a shared clinical vector space, ensuring retrieval is grounded in diagnostic truth, not pixel similarity.
+
+- **BiomedCLIP** multimodal embeddings with late fusion strategy
+- **LOINC-aware query rewriting** — natural language → clinical terminology → 100% context precision
+- **RAGAS evaluation pipeline** — faithfulness, answer relevancy, context precision, context recall
+- Full **audit logging** via on-prem vLLM inference. Zero external API calls.
+- Scale: 150K+ observations · 3,500+ chest X-rays
+
+`pgvector` `BiomedCLIP` `RAG` `RAGAS` `Mistral` `Llama3` `PostgreSQL` `HIPAA`
+
+---
+
+### 📊 [SLM Benchmarks](https://github.com/venom21adi/slm-benchmarks)
+**Honest benchmarks for small models on real hardware**
+
+No cherry-picked results. No marketing. Raw latency, token speed, resource usage, and output quality across real-world tasks — story writing, summarization, data extraction, scenario planning — on consumer laptops and edge devices.
+
+Models tested: Gemma 2B · Phi-3 Mini · Mistral 7B Instruct *(growing)*
+
+`SLM` `On-device AI` `Ollama` `Benchmarking` `Edge AI`
+
+---
+
+### 🎙️ [AI Voice — TTS Optimization](https://github.com/venom21adi/AI_Voice)
+**59% reduction in TTS inference time via speaker embedding caching**
+
+Production-focused optimization for text-to-speech pipelines — reducing latency without touching audio quality. Part of active R&D into speech intelligence for clinical coordination workflows.
+
+`TTS` `Speaker Embeddings` `Inference Optimization` `Speech AI`
+
+---
+
+## Production Systems (Proprietary — Resume Available)
+
+| Domain | System | Impact |
+|--------|---------|--------|
+| 🏥 Healthcare | On-prem RAG clinical assistant (Llama 3 / Mistral + pgvector) | 15 min → <30 sec query time |
+| 🏥 Healthcare | Agentic prior authorization system (MCP + CPT/ICD reasoning) | 35% reduction in claim delays |
+| 🏥 Healthcare | Revenue cycle data platform (500K+ claims/year) | $2.3M collections improvement |
+| 🏥 Healthcare | AR claims outcome prediction (multi-class ML, 82% accuracy) | $1.2M+ quarterly cash flow acceleration |
+| 💰 Fintech | Mortgage AI QC system (agentic + rule-based validation) | 55% reduction in manual QC workload |
+| 💰 Fintech | Loan analytics platform (Databricks, 8TB+ weekly, 25M+ loans) | $15M+ at-risk loan identification monthly |
+| ⚡ Industrial | Combustion instability prediction (GE Power gas turbines) | Physics-ML hybrid · 3 patents |
+
+---
+
+## Technical Stack
+
+**AI & LLM**
+`Llama 3` `Mistral` `RAG` `LangChain` `RAGAs` `MCP` `vLLM` `UnSloth` `PyTorch` `Agentic Workflows`
+
+**Data Engineering**
+`Databricks` `Delta Lake` `Apache Spark` `Azure Data Factory` `PostgreSQL` `pgvector` `Redis`
+
+**ML & Analytics**
+`Scikit-learn` `XGBoost` `Feature Engineering` `Power BI` `Apache Superset`
+
+**Infrastructure**
+`Docker` `Azure` `On-premise deployment` `FastAPI` `Python` `SQL`
+
+**Multimodal**
+`BiomedCLIP` `OpenCV` `Chatterbox TTS` `MFCC` `Voice Embeddings`
+
+---
+
+## Areas I'm Actively Exploring
+
+- 🔬 **Agentic AI** — stateful multi-agent orchestration for regulated workflows (LangGraph)
+- 🎙️ **Speech Intelligence** — audio feature extraction, voice embeddings, clinical transcription
+- 🔒 **Privacy-preserving AI** — on-prem deployment patterns for HIPAA/SOC2 environments
+- 📐 **RAG evaluation at scale** — beyond RAGAS, toward domain-calibrated reliability audits
+
+---
+
+## Let's Connect
+
+If you're building AI in **healthcare, fintech, or legal** — and care about systems that hold up under regulatory scrutiny — I'm interested in talking.
+
+Collaboration · Research · Consulting · Open Source
+
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adityarshah91/)
+
+---
+
+<div align="center">
+<sub>Building AI that operates where failure has consequences · Ahmedabad, India</sub>
+</div>
