@@ -59,7 +59,19 @@ Standard CLIP-based retrieval returns visually similar X-rays — not clinically
 `pgvector` `BiomedCLIP` `RAG` `RAGAS` `Mistral` `Llama3` `PostgreSQL` `HIPAA`
 
 ---
-
+ 
+### 🎛️ [Audio LoRA Fine-Tuning](https://github.com/venom21adi/audio-lora-finetuning)
+**Parameter-efficient adaptation, stress-tested on 30–60 minutes of data and a single RTX 3090**
+ 
+A methodology project for adapting a 4B-parameter DiT music model (ACE-Step) to a target domain it was never trained on, using the same constraints that show up in production: limited labeled data, one GPU, no room for silent failure. Same skill set as the clinical/fintech work — DoRA-based PEFT, structured annotation to remove label noise, and quantitative evaluation instead of "it sounds fine."
+ 
+- **DoRA (rank 128)** + `min_snr` loss weighting + CFG dropout for stable convergence on a small dataset
+- **Structured annotation pipeline** replacing free-form captions with consistent descriptors
+- **Quantitative evaluation** — spectral centroid, rolloff, ZCR, RMS energy, and per-component frequency-band energy, not just a loss curve
+- Fully reproducible: versioned configs, documented infra (RunPod + UV), before/after audio samples
+`DoRA` `LoRA` `PEFT` `Audio ML` `Fine-tuning Infrastructure` `Reproducibility`
+ 
+---
 ### 📊 [SLM Benchmarks](https://github.com/venom21adi/slm-benchmarks)
 **Honest benchmarks for small models on real hardware**
 
@@ -97,7 +109,7 @@ Production-focused optimization for text-to-speech pipelines — reducing latenc
 ## Technical Stack
 
 **AI & LLM**
-`Llama 3` `Mistral` `RAG` `LangChain` `RAGAs` `MCP` `vLLM` `UnSloth` `PyTorch` `Agentic Workflows`
+`Llama 3` `Mistral` `RAG` `LangChain` `RAGAs` `MCP` `vLLM` `UnSloth` `PyTorch` `Agentic Workflows` `LoRA / DoRA`
 
 **Data Engineering**
 `Databricks` `Delta Lake` `Apache Spark` `Azure Data Factory` `PostgreSQL` `pgvector` `Redis`
