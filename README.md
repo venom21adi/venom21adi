@@ -33,10 +33,10 @@ Currently building production-grade **agentic AI systems** for US healthcare and
 │                                                                 │
 │   Clinical & Financial AI that works when stakes are real       │
 │                                                                 │
-│   On-Prem LLMs  ──►  No PHI leaves the firewall               │
-│   Agentic Workflows ──►  Autonomous + auditable                │
-│   Multimodal RAG  ──►  Text + imaging + structured data        │
-│   Scale  ──►  150M+ records, 8TB+ weekly, 4M+ claims          │
+│   On-Prem LLMs  ──►  No PHI leaves the firewall                 │
+│   Agentic Workflows ──►  Autonomous + auditable                 │
+│   Multimodal RAG  ──►  Text + imaging + structured data         │
+│   Scale  ──►  150M+ records, 8TB+ weekly, 4M+ claims            │
 │                                                                 │
 └─────────────────────────────────────────────────────────────────┘
 ```
