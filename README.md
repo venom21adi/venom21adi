@@ -70,7 +70,20 @@ A methodology project for adapting a 4B-parameter DiT music model (ACE-Step) to 
 - **Quantitative evaluation** — spectral centroid, rolloff, ZCR, RMS energy, and per-component frequency-band energy, not just a loss curve
 - Fully reproducible: versioned configs, documented infra (RunPod + UV), before/after audio samples
 `DoRA` `LoRA` `PEFT` `Audio ML` `Fine-tuning Infrastructure` `Reproducibility`
+
+---
+### 🧭 [Semantic Vision](https://github.com/venom21adi/Semantic_Vision)
+**Parses a Python repo and shows what's actually built — structure, dependencies, call graph, and execution flow — instead of you reverse-engineering it from memory**
  
+A local-first codebase visualizer, built from scratch rather than wrapped around `pyan`/`code2flow`, because owning the parsing layer is the point.
+ 
+- **Custom AST-based parser** — recursive discovery, canonical symbol table, and call-site resolution across same-file calls, `self`/`cls`, multi-hop dotted chains, decorators, and star imports
+- **React 19 + Vite + TypeScript** frontend using `@xyflow/react` + `dagre` auto-layout, live tree filtering, and a right-click menu for source/docs/impact actions
+- **FastAPI backend** with atomic, merge-safe on-disk persistence for node positions and generated documentation
+- 43 backend + 79 frontend tests green, `ruff`/`tsc` clean
+- **Status:** parsing, API, graph rendering, and persistence are shipped. Impact analysis, AI-generated function docs, and execution-flow rendering are next, not yet built.
+- Architecture is deliberately language-neutral past the parsing layer, so Python is the first target, not the only one
+`AST` `Python` `React` `FastAPI` `Static Analysis` `Code Visualization`
 ---
 ### 📊 [SLM Benchmarks](https://github.com/venom21adi/slm-benchmarks)
 **Honest benchmarks for small models on real hardware**
