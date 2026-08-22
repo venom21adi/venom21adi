@@ -87,6 +87,7 @@ A local-first codebase visualizer, built from scratch rather than wrapped around
 - Architecture is deliberately language-neutral past the parsing layer, so Python is the first target, not the only one
 
 `AST` `Python` `React` `FastAPI` `LiteLLM` `Static Analysis` `Code Visualization`
+
 ---
 ### 📊 [SLM Benchmarks](https://github.com/venom21adi/slm-benchmarks)
 **Honest benchmarks for small models on real hardware**
