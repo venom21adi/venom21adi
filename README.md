@@ -73,17 +73,18 @@ A methodology project for adapting a 4B-parameter DiT music model (ACE-Step) to 
 
 ---
 ### 🧭 [Semantic Vision](https://github.com/venom21adi/Semantic_Vision)
-**Parses a Python repo and shows what's actually built — structure, dependencies, call graph, blast radius of a change, and AI-generated docs — instead of you reverse-engineering it from memory**
+**Parses a Python repo and shows what's actually built — structure, dependencies, call graph, execution flow, blast radius of a change, and AI-generated docs — instead of you reverse-engineering it from memory**
 
-A local-first codebase visualizer, built from scratch rather than wrapped around `pyan`/`code2flow`, because owning the parsing layer is the point.
+A local-first codebase visualizer, built from scratch rather than wrapped around `pyan`/`code2flow`, because owning the parsing layer is the point. All eight planned V1 milestones are shipped.
 
 - **Custom AST-based parser** — recursive discovery, canonical symbol table, and call-site resolution across same-file calls, `self`/`cls`, multi-hop dotted chains, decorators, and star imports
 - **Impact analysis** — right-click any function to see every direct/transitive caller and circular call chain, highlighted live on the graph
+- **Execution flowcharts** — a function's real control flow rebuilt from its AST: decisions, loops with visible back-edges, I/O, and calls to other functions in the repo, rendered as a conventional flowchart
 - **AI-generated documentation** — streamed live via LiteLLM from a local Ollama model, OpenAI, or Anthropic, assembled from real source plus call context rather than the function in isolation
-- **React 19 + Vite + TypeScript** frontend using `@xyflow/react` + `dagre` auto-layout, live tree filtering, and a right-click menu for source/docs/impact actions
+- **React 19 + Vite + TypeScript** frontend using `@xyflow/react` + `dagre` auto-layout, live tree filtering, and a right-click menu for source/docs/impact/flowchart actions
 - **FastAPI backend** with atomic, merge-safe on-disk persistence for node positions and generated documentation
-- 92 backend + 121 frontend tests green, `ruff`/`tsc` clean
-- **Status:** parsing, API, graph rendering, persistence, impact analysis, and AI documentation are shipped. Execution-flow rendering and Docker packaging are next.
+- **Docker packaging** — `docker compose up` starts the full stack, with a read-only repo mount plus a separately-writable persistence mount
+- 108 backend + 136 frontend tests green, `ruff`/`tsc` clean, every milestone adversarially reviewed before merge
 - Architecture is deliberately language-neutral past the parsing layer, so Python is the first target, not the only one
 
 `AST` `Python` `React` `FastAPI` `LiteLLM` `Static Analysis` `Code Visualization`
