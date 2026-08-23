@@ -69,6 +69,7 @@ A methodology project for adapting a 4B-parameter DiT music model (ACE-Step) to 
 - **Structured annotation pipeline** replacing free-form captions with consistent descriptors
 - **Quantitative evaluation** — spectral centroid, rolloff, ZCR, RMS energy, and per-component frequency-band energy, not just a loss curve
 - Fully reproducible: versioned configs, documented infra (RunPod + UV), before/after audio samples
+
 `DoRA` `LoRA` `PEFT` `Audio ML` `Fine-tuning Infrastructure` `Reproducibility`
 
 ---
