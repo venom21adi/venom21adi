@@ -74,21 +74,23 @@ A methodology project for adapting a 4B-parameter DiT music model (ACE-Step) to 
 
 ---
 ### 🧭 [Semantic Vision](https://github.com/venom21adi/Semantic_Vision)
-**Parses a Python repo and shows what's actually built — structure, dependencies, call graph, execution flow, blast radius of a change, and AI-generated docs — instead of you reverse-engineering it from memory**
 
-A local-first codebase visualizer, built from scratch rather than wrapped around `pyan`/`code2flow`, because owning the parsing layer is the point. All eight planned V1 milestones are shipped.
+**Understand what your code does, what depends on it, and what might break before you make a change.**
 
-- **Custom AST-based parser** — recursive discovery, canonical symbol table, and call-site resolution across same-file calls, `self`/`cls`, multi-hop dotted chains, decorators, and star imports
-- **Impact analysis** — right-click any function to see every direct/transitive caller and circular call chain, highlighted live on the graph
-- **Execution flowcharts** — a function's real control flow rebuilt from its AST: decisions, loops with visible back-edges, I/O, and calls to other functions in the repo, rendered as a conventional flowchart
-- **AI-generated documentation** — streamed live via LiteLLM from a local Ollama model, OpenAI, or Anthropic, assembled from real source plus call context rather than the function in isolation
-- **React 19 + Vite + TypeScript** frontend using `@xyflow/react` + `dagre` auto-layout, live tree filtering, and a right-click menu for source/docs/impact/flowchart actions
-- **FastAPI backend** with atomic, merge-safe on-disk persistence for node positions and generated documentation
-- **Docker packaging** — `docker compose up` starts the full stack, with a read-only repo mount plus a separately-writable persistence mount
-- 108 backend + 136 frontend tests green, `ruff`/`tsc` clean, every milestone adversarially reviewed before merge
-- Architecture is deliberately language-neutral past the parsing layer, so Python is the first target, not the only one
+A local-first codebase intelligence tool for Python, JavaScript, and TypeScript. Semantic Vision builds an interactive model of your codebase so you can explore its structure, trace dependencies, understand execution, analyze change impact, identify complexity hotspots, generate documentation, and follow code-to-data dependencies.
 
-`AST` `Python` `React` `FastAPI` `LiteLLM` `Static Analysis` `Code Visualization`
+- **Impact analysis** — Right-click any function to see every direct and transitive caller, detect circular call chains, and highlight the full blast radius of a change directly on the graph. Designed to help review changes made by AI coding agents as well as your own.
+- **Interactive call graph** — Explore directories, files, classes, functions, imports, and calls as an interactive graph with search, filtering, navigation, and automatic layout.
+- **Execution flowcharts** — Reconstruct a function's actual control flow from its AST/CST, including branches, loops, back-edges, I/O operations, and calls to other functions.
+- **Complexity analysis** — Calculate cyclomatic complexity across the repository, visualize complexity as a graph heatmap, and drill into the functions and callers that matter.
+- **AI-generated documentation** — Generate Markdown documentation using the function's actual source and surrounding call context rather than treating it in isolation. Supports local Ollama models, OpenAI, and Anthropic through LiteLLM.
+- **Code-to-data lineage** — Connect application code to SQLAlchemy models, dbt manifests, and live database schemas to trace dependencies from functions to tables and individual columns.
+- **Static analysis at the core** — Python uses the built-in `ast` module while JavaScript/TypeScript use tree-sitter. The repository is analyzed without executing your code.
+- **Local-first and private** — The core analysis runs locally with no account, cloud dependency, or telemetry. AI documentation is optional and can use a local Ollama model.
+- **VS Code extension** — Open the graph and run impact analysis directly from your editor, with the backend bundled into the extension for Windows, macOS, and Linux.
+- **Docker support** — Run the complete application with Docker Compose, including isolated repository and persistence mounts.
+
+`Python` `JavaScript` `TypeScript` `Static Analysis` `Call Graph` `Impact Analysis` `Code Visualization` `AST` `React` `FastAPI` `LiteLLM` `VS Code`
 
 ---
 ### 📊 [SLM Benchmarks](https://github.com/venom21adi/slm-benchmarks)
